@@ -13,7 +13,7 @@
 5. Tap the Back arrow.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/3eb1a073-4c17-4014-84aa-4b97edfa7adb" />
-6. Go to the Blank tab.
+6. Go to the required tab (Blank/Assembly).
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/590c922b-bcec-4cb9-a4ec-cea6ba810a47" />
 7. Select an operation to view.
