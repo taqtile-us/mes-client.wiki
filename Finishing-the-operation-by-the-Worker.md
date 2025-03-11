@@ -1,3 +1,6 @@
+1. Open the main menu.
+
+<img width="1440" alt="Image" src="https://github.com/user-attachments/assets/c9e5685b-f8c8-4c4a-9600-a7d6ee7b7eae" />
 2. Go to the My tasks section.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/b8b873fb-2964-4789-a608-e16a41d9d443" />
