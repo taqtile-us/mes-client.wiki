@@ -7,7 +7,7 @@
 3. Tap the add new order icon in the bottom right.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/abc82bb9-35c6-44f3-9909-68a2cf722ea8" />
-4. Fill in the fields with order information.
+4. Fill in the input fields with order information.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/d048657a-7589-4d11-b01c-9b795b1e0e99" />
 5. Tap the Save button and go to the Not started tab.
