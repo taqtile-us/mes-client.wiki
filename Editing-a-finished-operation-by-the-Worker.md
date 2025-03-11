@@ -7,7 +7,7 @@
 3. Go to the Done tab.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/a21161cd-65b2-40e9-9a95-7d79f3c5c02f" />
-4. Open the last finished operation.
+4. Open the operation for editing.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/2a598b2d-dc7b-478a-902f-2db8e8ab42d6" />
 5. Tap the edit icon in the bottom right.
