@@ -7,7 +7,7 @@
 3. Open an order with operation in progress.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/1f6235fa-2578-4d38-8186-fd4efa27eb56" />
-4. Go to the required tab and open the operation in progress.
+4. Go to the required tab (Blank/Assembly) and open the operation in progress.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/d267d6eb-4f4f-4fc2-97f6-a12e6c38541f" />
 5. Tap the employee's username.
