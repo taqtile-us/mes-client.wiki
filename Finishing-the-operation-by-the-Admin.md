@@ -36,7 +36,7 @@
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/4205bc37-e234-4907-93e9-3676bac60dc4" />
 13. Select an employee whose task has been now finished.
 
-<img width="1440" alt="Image" src="https://github.com/user-attachments/assets/6e5b12bc-b209-411a-8467-5e1480bff174" />
+<img width="1440" alt="Screenshot 2025-03-11 at 11 36 26" src="https://github.com/user-attachments/assets/6b049193-f95b-4fdd-a727-bd7114d01b6e" />
 14. Go to the Tasks section.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/10e6687a-0cd9-447b-8e54-d30b41bd206e" />
