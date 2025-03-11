@@ -1,4 +1,3 @@
-**Creating a new order by the Admin**
 1. Log in as an employee with the Admin role.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/73a671ac-0234-4952-9d9e-dc387652a784" />
