@@ -13,10 +13,10 @@
 5. Tap the edit icon in the bottom right.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/c27758fc-199a-4938-803a-db478dbd39f7" />
-6. Tap the start time of the operation.
+6. Tap the start/finish time of the operation.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/70f2b5ba-2edc-4b4e-abef-c6086db23452" />
-7. Set a new operation start time.
+7. Set a new operation start/finish time.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/b217d468-4e9e-482b-b7d4-bee38abeb5c3" />
 8. Tap the Save button.
