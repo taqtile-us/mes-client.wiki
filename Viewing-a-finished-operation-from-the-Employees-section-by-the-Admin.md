@@ -2,7 +2,7 @@
 <img width="1440" alt="Screenshot 2025-03-11 at 12 34 34" src="https://github.com/user-attachments/assets/37bab1a7-20b7-4f30-be38-b3e8fb2bd260" />
 2. Go to the Employees section.
 <img width="1440" alt="Screenshot 2025-03-11 at 12 34 44" src="https://github.com/user-attachments/assets/0b78f7a4-74ac-4430-b3b3-0ce48131f826" />
-3. Select the employee's username.
+3. Select the employee's name.
 <img width="1440" alt="Screenshot 2025-03-11 at 12 34 52" src="https://github.com/user-attachments/assets/07c2e0bd-5554-4c28-b5f1-5a41992a0ef4" />
 4. Go to the Tasks section.
 <img width="1440" alt="Screenshot 2025-03-11 at 12 35 00" src="https://github.com/user-attachments/assets/cf081fc3-731d-4832-9077-9d66cc16d444" />
