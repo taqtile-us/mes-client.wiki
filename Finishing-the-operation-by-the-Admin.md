@@ -4,10 +4,10 @@
 2. Go to the Orders section.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/d75b4a71-90bb-4bdb-a4e6-5e8a616a6cd0" />
-3. Open an order that is in progress.
+3. Open an order with operation in progress.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/1f6235fa-2578-4d38-8186-fd4efa27eb56" />
-4. Open an operation in the Assembly tab.
+4. Go to the required tab and open the operation in progress.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/d267d6eb-4f4f-4fc2-97f6-a12e6c38541f" />
 5. Tap the employee's username.
