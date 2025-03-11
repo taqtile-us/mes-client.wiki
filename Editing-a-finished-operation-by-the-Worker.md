@@ -25,6 +25,3 @@
 9. Tap the Save button.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/1571211e-4214-4627-9d78-2d40d4f97546" />
-10. Open the edited operation.
-
-<img width="1440" alt="Image" src="https://github.com/user-attachments/assets/09c3a7fd-4865-4c6a-b8c9-3c5988bfd2e9" />
