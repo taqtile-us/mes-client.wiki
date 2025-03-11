@@ -16,9 +16,7 @@
 <img width="1440" alt="Screenshot 2025-03-11 at 14 27 55" src="https://github.com/user-attachments/assets/c5b30c85-fa35-4a18-af2a-075a4f93446a" />
 9. Tap the Save button.
 <img width="1440" alt="Screenshot 2025-03-11 at 14 28 02" src="https://github.com/user-attachments/assets/8c74b537-cc0b-4cc1-8fc7-e8d053bcb90e" />
-10. Tap the Save button.
-<img width="1440" alt="Screenshot 2025-03-11 at 14 28 02" src="https://github.com/user-attachments/assets/00ece000-8ad1-42ff-8a45-fcd566e61bfb" />
-11. Tap the Back arrow.
+10. Tap the Back arrow.
 <img width="1440" alt="Screenshot 2025-03-11 at 14 28 12" src="https://github.com/user-attachments/assets/c9f89cd2-46a3-4cc9-ab32-e7ca4a7b93fc" />
-12. Tap the Save button.
+11. Tap the Save button.
 <img width="1440" alt="Screenshot 2025-03-11 at 14 28 20" src="https://github.com/user-attachments/assets/8b3d8c43-aca9-4831-9e7e-4f50b31b7d79" />
