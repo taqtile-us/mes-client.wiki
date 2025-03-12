@@ -2,6 +2,8 @@
 [Creating a new order](https://github.com/taqtile-us/mes-client/wiki/Creating-a-new-order)
 
 [Editing a finished operation from the Orders section by the Admin](https://github.com/taqtile-us/mes-client/wiki/Editing-a-finished-operation-from-the-Orders-section-by-the-Admin)
+
+[Finishing the operation from the Orders section by the Admin](https://github.com/taqtile-us/mes-client/wiki/Finishing-the-operation-from-the-Orders-section-by-the-Admin)
 ## Reports
 [Downloading a full report for a specific period](https://github.com/taqtile-us/mes-client/wiki/Downloading-a-full-report-for-a-specific-period)
 
@@ -25,6 +27,8 @@
 [Editing a finished operation from the Employees section by the Admin](https://github.com/taqtile-us/mes-client/wiki/Editing-a-finished-operation-from-the-Employees-section-by-the-Admin)
 
 [Editing an employee](https://github.com/taqtile-us/mes-client/wiki/Editing-an-employee)
+
+[Finishing the operation from the Employees section by the Admin](https://github.com/taqtile-us/mes-client/wiki/Finishing-the-operation-from-the-Employees-section-by-the-Admin)
 ## Directories
 [Creating a new entry in a directory](https://github.com/taqtile-us/mes-client/wiki/Creating-a-new-entry-in-a-directory)
 
