@@ -1,4 +1,4 @@
-1. Log in as an employee with the Admin role.
+## 1. Log in as an employee with the Admin role.
 
 <img width="1440" alt="Image" src="https://github.com/user-attachments/assets/73a671ac-0234-4952-9d9e-dc387652a784" />
 2. Go to the Orders section.
