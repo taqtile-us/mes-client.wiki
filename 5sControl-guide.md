@@ -22,3 +22,8 @@
 
 [Editing an employee](https://github.com/taqtile-us/mes-client/wiki/Editing-an-employee)
 ## Directories
+[Creating a new entry in a directory](https://github.com/taqtile-us/mes-client/wiki/Creating-a-new-entry-in-a-directory)
+
+[Deleting an entry in a directory](https://github.com/taqtile-us/mes-client/wiki/Deleting-an-entry-in-a-directory)
+
+[Editing an entry in a directory](https://github.com/taqtile-us/mes-client/wiki/Editing-an-entry-in-a-directory)
