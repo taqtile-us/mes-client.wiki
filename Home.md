@@ -1,9 +1,11 @@
 ## Orders
 [Creating a new order](https://github.com/taqtile-us/mes-client/wiki/Creating-a-new-order)
 ## Reports
-[Creating a new order](https://github.com/taqtile-us/mes-client/wiki/Creating-a-new-order)
-[Creating a new order](https://github.com/taqtile-us/mes-client/wiki/Creating-a-new-order)
-[Creating a new order](https://github.com/taqtile-us/mes-client/wiki/Creating-a-new-order)
+[Downloading a full report for a specific period](https://github.com/taqtile-us/mes-client/wiki/Downloading-a-full-report-for-a-specific-period)
+
+[Downloading a report on a specific employee](https://github.com/taqtile-us/mes-client/wiki/Downloading-a-report-on-a-specific-employee)
+
+[Downloading a report on a specific order](https://github.com/taqtile-us/mes-client/wiki/Downloading-a-report-on-a-specific-order)
 ## Data configuration
 ## Camera settings
 ## Employees
