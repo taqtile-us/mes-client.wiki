@@ -3,7 +3,7 @@
 2. Go to the Data configuration section.
 <img width="1440" alt="Screenshot 2025-03-12 at 12 46 16" src="https://github.com/user-attachments/assets/449e28f6-71fc-429e-b465-25ee09961be7" />
 3. Go to the General directories section.
-![Screenshot 2025-03-12 at 12 46 25](https://github.com/user-attachments/assets/11c0bac8-ad2c-40a8-aa01-0370d45693cf)
+<img width="1440" alt="Screenshot 2025-03-12 at 14 16 02" src="https://github.com/user-attachments/assets/b72de78a-ce70-4748-a55d-76947ef3e77b" />
 4. Open the directory for editing.
 <img width="1440" alt="Screenshot 2025-03-12 at 12 46 38" src="https://github.com/user-attachments/assets/81195ee1-38e7-4943-820d-6e1ffd5c4a05" />
 5. Tap the edit directory icon in the bottom right.
