@@ -14,4 +14,11 @@
 [Editing a directory](https://github.com/taqtile-us/mes-client/wiki/Editing-a-directory)
 ## Camera settings
 ## Employees
+[Adding an employee with administrator rights](https://github.com/taqtile-us/mes-client/wiki/Adding-an-employee-with-administrator-rights)
+
+[Adding an employee with worker rights](https://github.com/taqtile-us/mes-client/wiki/Adding-an-employee-with-worker-rights)
+
+[Deleting an employee](https://github.com/taqtile-us/mes-client/wiki/Deleting-an-employee)
+
+[Editing an employee](https://github.com/taqtile-us/mes-client/wiki/Editing-an-employee)
 ## Directories
