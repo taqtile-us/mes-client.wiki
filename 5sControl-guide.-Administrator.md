@@ -4,6 +4,7 @@
 [Editing a finished operation from the Orders section by the Admin](https://github.com/taqtile-us/mes-client/wiki/Editing-a-finished-operation-from-the-Orders-section-by-the-Admin)
 
 [Finishing the operation from the Orders section by the Admin](https://github.com/taqtile-us/mes-client/wiki/Finishing-the-operation-from-the-Orders-section-by-the-Admin)
+
 [Tracking the status of order operations for a certain period](https://github.com/taqtile-us/mes-client/wiki/Tracking-the-status-of-order-operations-for-a-certain-period)
 
 [Viewing a finished operation from the Orders section](https://github.com/taqtile-us/mes-client/wiki/Viewing-a-finished-operation-from-the-Orders-section)
