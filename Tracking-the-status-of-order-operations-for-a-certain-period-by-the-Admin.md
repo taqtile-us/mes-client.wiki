@@ -2,7 +2,7 @@
 <img width="1440" alt="Screenshot 2025-03-12 at 11 16 50" src="https://github.com/user-attachments/assets/c55b1ab4-0450-4e0a-9d8c-1580945c23d2" />
 2. Go to the Orders section.
 <img width="1440" alt="Screenshot 2025-03-12 at 11 17 00" src="https://github.com/user-attachments/assets/32c54385-f248-46d1-9a6d-1368b2d8f3e1" />
-3. Tap the icon in the top right.
+3. Tap the Orders View icon in the top right.
 <img width="1440" alt="Screenshot 2025-03-12 at 11 17 09" src="https://github.com/user-attachments/assets/7ffb56ad-c633-46fb-8e74-bd64fec3f0e0" />
 4. Tap the Settings icon in the top right, select the ERP system and check the boxes next to the required operations.
 <img width="1440" alt="Screenshot 2025-03-12 at 11 25 05" src="https://github.com/user-attachments/assets/c97aa63b-86d3-47b5-abac-9de5872d7d85" />
