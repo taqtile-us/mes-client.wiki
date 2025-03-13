@@ -23,6 +23,7 @@
 
 [Editing a directory](https://github.com/taqtile-us/mes-client/wiki/Editing-a-directory)
 ## Camera settings
+[Adding a camera](https://github.com/taqtile-us/mes-client/wiki/Adding-a-camera)
 ## Employees
 [Adding an employee with administrator rights](https://github.com/taqtile-us/mes-client/wiki/Adding-an-employee-with-administrator-rights)
 
