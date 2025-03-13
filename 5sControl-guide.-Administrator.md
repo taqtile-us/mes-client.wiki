@@ -29,6 +29,8 @@
 
 [Adding a camera zone using 4 points mode](https://github.com/taqtile-us/mes-client/wiki/Adding-a-camera-zone-using-4-points-mode)
 
+[Deleting a camera](https://github.com/taqtile-us/mes-client/wiki/Deleting-a-camera)
+
 [Deleting a camera zone](https://github.com/taqtile-us/mes-client/wiki/Deleting-a-camera-zone)
 ## Employees
 [Adding an employee with administrator rights](https://github.com/taqtile-us/mes-client/wiki/Adding-an-employee-with-administrator-rights)
